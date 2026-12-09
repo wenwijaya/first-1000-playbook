@@ -1,0 +1,1 @@
+{"description":"Program that writes a short plan for making $1,000 in the first week with an AI agent.","name":"first-1000-playbook","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
